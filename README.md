@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=3"><img src="assets/hero-light.svg?v=3" width="100%" alt="Hi, I&#x27;m bananomonkey"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=4"><img src="assets/hero-light.svg?v=4" width="100%" alt="Hi, I&#x27;m bananomonkey"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg?v=2"><img src="assets/social-l-light.svg?v=2" width="25.871%" alt=""></picture><a href="https://github.com/bananomonkey"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg?v=2"><img src="assets/social-1-light.svg?v=2" width="16.014%" alt="github"></picture></a><a href="https://bananomonkey.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg?v=2"><img src="assets/social-2-light.svg?v=2" width="32.242%" alt="language"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg?v=2"><img src="assets/social-r-light.svg?v=2" width="25.871%" alt=""></picture>
 
