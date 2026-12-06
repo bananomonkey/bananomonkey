@@ -4,7 +4,7 @@
   "seed": "#38BDF8",
   "seedFromAvatar": false,
   "scheme": "tonalSpot",
-  "motion": true,
+  "motion": false,
   "iconFill": true,
   "order": [
     "hero",
