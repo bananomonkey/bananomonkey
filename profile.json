@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "login": "bananamonkey",
+  "login": "bananomonkey",
   "seed": "#38BDF8",
   "seedFromAvatar": false,
   "scheme": "tonalSpot",
@@ -20,7 +20,7 @@
   "hidden": [],
   "hero": {
     "greeting": "Hi, I'm",
-    "name": "bananamonkey",
+    "name": "bananomonkey",
     "subtitle": "DevOps engineer. I automate infrastructure, keep services reliable, and write code when needed.",
     "typing": true,
     "avatarShape": "cookie12",
@@ -304,11 +304,11 @@
     "items": [
       {
         "icon": "brand:github",
-        "url": "https://github.com/bananamonkey"
+        "url": "https://github.com/bananomonkey"
       },
       {
         "icon": "language",
-        "url": "https://bananamonkey.github.io/"
+        "url": "https://bananomonkey.github.io/"
       }
     ],
     "variant": "chip",
@@ -320,7 +320,7 @@
       {
         "icon": "language",
         "label": "My website",
-        "url": "https://bananamonkey.github.io/",
+        "url": "https://bananomonkey.github.io/",
         "style": "filled"
       },
       {
