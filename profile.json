@@ -308,7 +308,7 @@
       },
       {
         "icon": "language",
-        "url": "https://bananomonkey.github.io/"
+        "url": "https://bananomonkey.github.io/portfolio/"
       }
     ],
     "variant": "chip",
@@ -320,7 +320,7 @@
       {
         "icon": "language",
         "label": "My website",
-        "url": "https://bananomonkey.github.io/",
+        "url": "https://bananomonkey.github.io/portfolio/",
         "style": "filled"
       },
       {
