@@ -1,8 +1,8 @@
 {
- "key": "103b71cd",
+ "key": "96a7ecc4",
  "stars": 0,
- "contributions": 145,
- "repos": 8,
+ "contributions": 153,
+ "repos": 10,
  "followers": 0,
  "languages": [
   [
@@ -11,7 +11,7 @@
   ],
   [
    "Python",
-   801145
+   855997
   ],
   [
    "Rust",
@@ -31,7 +31,7 @@
   ],
   [
    "CSS",
-   29789
+   31411
   ]
  ],
  "days": [
@@ -116,11 +116,15 @@
     "today": false
    },
    {
-    "c": 9,
+    "c": 16,
     "day": 7,
     "today": true
    },
-   null,
+   {
+    "c": 1,
+    "day": 8,
+    "today": false
+   },
    null,
    null,
    null,
@@ -133,6 +137,31 @@
  },
  "pins": [],
  "all": [
+  {
+   "name": "telegram-shop-bot",
+   "url": "https://github.com/bananomonkey/telegram-shop-bot",
+   "text": "Telegram-бот магазина: каталог, корзина, оформление заказа, статусы и админ-панель",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "aiogram",
+    "ecommerce",
+    "python",
+    "sqlite",
+    "telegram-bot",
+    "telegram-shop"
+   ]
+  },
+  {
+   "name": "voice-teleprompter-android",
+   "url": "https://github.com/bananomonkey/voice-teleprompter-android",
+   "text": "Suflyor (Суфлёр): free voice-following teleprompter app for Android. Scrolls as you speak, floats over Instagram, TikTok and the camera. Speech recognized on the phone in 14 languages, no internet permission. Телесуфлёр по голосу для Android.",
+   "fork": true,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
   {
    "name": "bananomonkey",
    "url": "https://github.com/bananomonkey/bananomonkey",
