@@ -1,17 +1,17 @@
 {
- "key": "9b3e097",
+ "key": "df317f5b",
  "stars": 0,
- "contributions": 185,
+ "contributions": 186,
  "repos": 11,
  "followers": 0,
  "languages": [
   [
    "Dart",
-   1351443
+   1393460
   ],
   [
    "Python",
-   866109
+   874069
   ],
   [
    "Kotlin",
@@ -35,43 +35,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 0,
-    "day": 29,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 30,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 1,
-    "today": false
-   },
-   {
-    "c": 2,
-    "day": 2,
-    "today": false
-   },
-   {
-    "c": 3,
-    "day": 3,
-    "today": false
-   },
-   {
-    "c": 1,
-    "day": 4,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 5,
-    "today": false
-   }
-  ],
   [
    {
     "c": 14,
@@ -141,10 +104,23 @@
     "today": false
    },
    {
-    "c": 15,
+    "c": 16,
     "day": 19,
     "today": true
    }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
@@ -159,7 +135,7 @@
    "text": "Russian draughts 8×8 analysis over draughts.io: on-device board recognition, built-in Go engine, floating panel and arrow, optional auto-play and offline game. No internet permission.",
    "fork": false,
    "stars": 0,
-   "language": "Kotlin",
+   "language": "Dart",
    "topics": [
     "accessibility-service",
     "android",
